@@ -2,7 +2,10 @@
  
 Simulation multi-agents d'un incendie de forêt, développée en NetLogo.
 
-![Aperçu 1 de la simulation](images/apercu1.png) ![Aperçu 2 de la simulation](images/apercu2.png)
+<p align="center">
+ <img src="apercu1.png" alt="Aperçu1 de la simulation" width="45%">
+ <img src="apercu2.png" alt="Aperçu2 de la simulation" width="45%">
+</p>
  
 ## Présentation
  
@@ -75,7 +78,7 @@ Valeurs par défaut des curseurs et interrupteurs de l'interface :
 | `temps-repousse-crame`       | Temps de repousse d'un patch cramé (ticks)    | 6      |
 | `vitesse-propagation-feu`    | Chance (%) de propagation du feu              | 10     |
 
-![Aperçu de l'interface](images/interface.png)
+![Aperçu de l'interface](interface.png)
  
 ---
  
